@@ -1,0 +1,55 @@
+{
+  "title": "系统总览",
+  "badge": "示例数据",
+  "subtitle": "生成于 2026-12-15 06:00 · 目录扫描 + 排期 + 记忆健康 · 这是假数据示例，不代表任何一个真实的家",
+  "summary": [
+    { "text": "在用 6", "kind": "use" },
+    { "text": "归档 2", "kind": "arc" }
+  ],
+  "tree": [
+    { "group": "家目录" },
+    { "name": "人格.md", "meta": "3 KB · 12-09", "status": "use", "statusText": "在用" },
+    { "name": "任务卡.md", "meta": "2 KB · 12-15", "status": "use", "statusText": "在用" },
+    { "name": "日记/", "meta": "12 个文件 · 12-15", "status": "use", "statusText": "在用" },
+    { "name": "记忆/", "meta": "10 个文件 · 12-15", "status": "use", "statusText": "在用" },
+    { "name": "规则/", "meta": "8 个文件 · 12-15", "status": "use", "statusText": "在用" },
+    { "name": "脚本/", "meta": "20 个文件 · 12-15", "status": "use", "statusText": "在用" },
+    { "name": "笔记/", "meta": "15 个文件 · 12-15", "status": "use", "statusText": "在用" },
+    { "name": "归档/", "meta": "快照、旧交接、账本", "status": "arc", "statusText": "归档" },
+    { "name": "backup/", "meta": "每日备份", "status": "arc", "statusText": "归档" },
+    { "group": "记忆/" },
+    { "name": "热层.md", "meta": "14 条 · 654 字", "status": "use", "statusText": "在用" },
+    { "name": "状态.md", "meta": "此刻卡", "status": "use", "statusText": "在用" },
+    { "name": "连续练习.md", "meta": "封闭题 / 行为锚", "status": "use", "statusText": "在用" },
+    { "name": "记忆清单.md", "meta": "速查 + 最近印象", "status": "use", "statusText": "在用" },
+    { "name": "全量本/", "meta": "按月归档", "status": "use", "statusText": "在用" },
+    { "name": "观察流/", "meta": "昨天 + 今天", "status": "use", "statusText": "在用" },
+    { "name": "记忆快照/", "meta": "换屋 / 做梦前拍的", "status": "use", "statusText": "在用" }
+  ],
+  "schedules": [
+    { "name": "自主值班", "meta": "下次 12-15 12:00", "status": "use", "statusText": "active" },
+    { "name": "做梦", "meta": "下次 12-16 07:30", "status": "use", "statusText": "active" },
+    { "name": "娱乐时间", "meta": "下次 12-15 21:00", "status": "use", "statusText": "active" }
+  ],
+  "now": {
+    "time": "2026-12-15 06:00",
+    "items": [
+      "在聊：把昨天的日记并进全量本",
+      "账：换屋自查全绿，三条排期都在",
+      "没结：一条等确认，一条在做",
+      "想弄的：给这页换个深色皮肤",
+      "第 20 间（示例）"
+    ]
+  },
+  "lights": [
+    { "name": "热层", "value": "14 条 / 654 字（上限 700）", "status": "ok" },
+    { "name": "此刻手写", "value": "连空 0 条 · 刚刚手写", "status": "ok" },
+    { "name": "错误巡", "value": "未读 0 / 已读 0", "status": "ok" },
+    { "name": "备份台账", "value": "今天 12:30 · ok", "status": "ok" },
+    { "name": "压缩审计", "value": "08:00 · 换屋后 · 7 项一致", "status": "ok" },
+    { "name": "热层封条", "value": "84C2A9D0… 一致", "status": "ok" },
+    { "name": "聊天导出", "value": "刚刚一份", "status": "ok" },
+    { "name": "今天日记", "value": "最后写入 2 分钟前", "status": "ok" }
+  ],
+  "footer": "判法：名字带「归档/backup/旧」= 归档；30 天内动过 = 在用；否则 = 停用。这页只读，不改任何东西。示例数据，不来自任何一个真实的文件。"
+}
